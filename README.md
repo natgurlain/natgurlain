@@ -22,7 +22,8 @@ I'm interested in autonomous systems, deep learning, and tools that push the bou
 
 | Project | Description |
 |---------|-------------|
-| [**Seraph**](https://seraph.quest) | Open-source AI agent with persistent memory, autonomous tool use, and a retro 16-bit RPG interface |
+| [**Seraph**](https://seraph.quest) | Workspace-first AI guardian with persistent memory, proactive scheduling, desktop awareness, tool use, reusable workflows, and a live browser cockpit for operator control |
+| [**MAAS**](https://github.com/neurion-ai/maas) | Codex-first control plane for supervising autonomous work, with governed execution loops, explicit review and recovery, project memory, and observable runs, logs, traces, and incidents |
 | [**StakeScope**](https://stakescope.app) | Multi-chain staking explorer with real-time validator analytics and reward calculators |
 | [**alpha-q**](https://github.com/natgurlain/alpha-q) | DQN-to-Rainbow: incremental deep RL implementations for Atari with MLFlow tracking |
 | [**deep-focus**](https://github.com/natgurlain/deep-focus) | Lightweight macOS website blocker using hosts file manipulation and cron scheduling |

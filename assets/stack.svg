@@ -1,0 +1,105 @@
+<svg width="1200" height="250" viewBox="0 0 1200 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="stackBg" x1="0" y1="0" x2="1200" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0a0a0b"/>
+      <stop offset="50%" stop-color="#0e0e13"/>
+      <stop offset="100%" stop-color="#0a0a0b"/>
+    </linearGradient>
+    <linearGradient id="stackAccent" x1="40" y1="0" x2="1160" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="35%" stop-color="#a78bfa"/>
+      <stop offset="70%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#c4b5fd"/>
+    </linearGradient>
+    <pattern id="stackGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#23232a" stroke-width="0.7" stroke-opacity="0.45"/>
+    </pattern>
+    <clipPath id="stackClip">
+      <rect x="1" y="1" width="1198" height="248" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#stackClip)">
+    <rect width="1200" height="250" fill="url(#stackBg)"/>
+    <rect width="1200" height="250" fill="url(#stackGrid)"/>
+    <rect x="0" y="0" width="1200" height="3" fill="url(#stackAccent)"/>
+
+    <!-- Header strip -->
+    <text x="44" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#8b8b97" letter-spacing="1.2">LOCAL-FIRST AI &amp; AGENT ARCHITECTURE</text>
+    <text x="1156" y="36" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a78bfa">natgurlain.com</text>
+
+    <!-- Card 1: Inference -->
+    <g transform="translate(44, 58)">
+      <rect width="255" height="158" rx="12" fill="#141418" stroke="#23232a" stroke-width="1.2"/>
+      <rect x="16" y="0" width="223" height="2.5" rx="1.25" fill="#34d399"/>
+      <text x="18" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#34d399">01 · INFERENCE</text>
+      <text x="18" y="51" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#f4f4f5">Hangar + 3090</text>
+      <line x1="18" y1="66" x2="237" y2="66" stroke="#23232a" stroke-width="1"/>
+      <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a1a1aa">
+        <text x="18" y="88">OpenAI-compatible proxy</text>
+        <text x="18" y="108">Pinned TOML + sha256</text>
+        <text x="18" y="128">Per-GPU bay swapping</text>
+        <text x="18" y="148" fill="#8b8b97">llamAmpere · Strata</text>
+      </g>
+    </g>
+
+    <!-- Connector 1 -> 2 -->
+    <line x1="304" y1="137" x2="322" y2="137" stroke="#3f3f46" stroke-width="1.5"/>
+    <path d="M 318 132 L 324 137 L 318 142" stroke="#a78bfa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+    <!-- Card 2: Agents -->
+    <g transform="translate(329, 58)">
+      <rect width="255" height="158" rx="12" fill="#141418" stroke="#23232a" stroke-width="1.2"/>
+      <rect x="16" y="0" width="223" height="2.5" rx="1.25" fill="#a78bfa"/>
+      <text x="18" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#a78bfa">02 · AGENTS</text>
+      <text x="18" y="51" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#f4f4f5">Seraph &amp; MAAS</text>
+      <line x1="18" y1="66" x2="237" y2="66" stroke="#23232a" stroke-width="1"/>
+      <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a1a1aa">
+        <text x="18" y="88">Persistent agent memory</text>
+        <text x="18" y="108">Proactive scheduling</text>
+        <text x="18" y="128">Governed Codex runs</text>
+        <text x="18" y="148" fill="#8b8b97">Human approval &amp; traces</text>
+      </g>
+    </g>
+
+    <!-- Connector 2 -> 3 -->
+    <line x1="589" y1="137" x2="607" y2="137" stroke="#3f3f46" stroke-width="1.5"/>
+    <path d="M 603 132 L 609 137 L 603 142" stroke="#38bdf8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+    <!-- Card 3: Harness -->
+    <g transform="translate(614, 58)">
+      <rect width="255" height="158" rx="12" fill="#141418" stroke="#23232a" stroke-width="1.2"/>
+      <rect x="16" y="0" width="223" height="2.5" rx="1.25" fill="#38bdf8"/>
+      <text x="18" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#38bdf8">03 · HARNESS</text>
+      <text x="18" y="51" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#f4f4f5">14 DSH Plugins</text>
+      <line x1="18" y1="66" x2="237" y2="66" stroke="#23232a" stroke-width="1"/>
+      <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a1a1aa">
+        <text x="18" y="88">dsh-browser-agent</text>
+        <text x="18" y="108">dsh-remote (SSH)</text>
+        <text x="18" y="128">dsh-dreaming · self-ctx</text>
+        <text x="18" y="148" fill="#8b8b97">dsh-hangar + 9 utilities</text>
+      </g>
+    </g>
+
+    <!-- Connector 3 -> 4 -->
+    <line x1="874" y1="137" x2="892" y2="137" stroke="#3f3f46" stroke-width="1.5"/>
+    <path d="M 888 132 L 894 137 L 888 142" stroke="#c4b5fd" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+    <!-- Card 4: Tools & Apps -->
+    <g transform="translate(899, 58)">
+      <rect width="255" height="158" rx="12" fill="#141418" stroke="#23232a" stroke-width="1.2"/>
+      <rect x="16" y="0" width="223" height="2.5" rx="1.25" fill="#c4b5fd"/>
+      <text x="18" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#c4b5fd">04 · TOOLS &amp; APPS</text>
+      <text x="18" y="51" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#f4f4f5">Daily Software</text>
+      <line x1="18" y1="66" x2="237" y2="66" stroke="#23232a" stroke-width="1"/>
+      <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a1a1aa">
+        <text x="18" y="88">Utter (on-device Swift)</text>
+        <text x="18" y="108">WorkWall · Hush · Repaint</text>
+        <text x="18" y="128">Leitro · From The Greats</text>
+        <text x="18" y="148" fill="#8b8b97">StakeScope · BrainFLOPS</text>
+      </g>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="248" rx="16" stroke="#23232a" stroke-width="1.5"/>
+</svg>

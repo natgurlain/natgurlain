@@ -1,0 +1,95 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0a0a0b"/>
+      <stop offset="55%" stop-color="#0e0e13"/>
+      <stop offset="100%" stop-color="#0b0d14"/>
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 70) rotate(25) scale(460 220)">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1030 250) rotate(-20) scale(440 210)">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="40" y1="0" x2="1160" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#a78bfa"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#23232a" stroke-width="0.7" stroke-opacity="0.55"/>
+    </pattern>
+    <clipPath id="frameClip">
+      <rect x="1" y="1" width="1198" height="318" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frameClip)">
+    <rect width="1200" height="320" fill="url(#bgGrad)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <rect width="1200" height="320" fill="url(#glowLeft)"/>
+    <rect width="1200" height="320" fill="url(#glowRight)"/>
+
+    <!-- Top accent hairline -->
+    <rect x="0" y="0" width="1200" height="3" fill="url(#accentLine)"/>
+
+    <!-- Window chrome -->
+    <rect x="1" y="3" width="1198" height="40" fill="#111115" fill-opacity="0.92"/>
+    <line x1="1" y1="43" x2="1199" y2="43" stroke="#23232a" stroke-width="1"/>
+    <circle cx="28" cy="23" r="6" fill="#ff5f57"/>
+    <circle cx="48" cy="23" r="6" fill="#febc2e"/>
+    <circle cx="68" cy="23" r="6" fill="#28c840"/>
+    <text x="600" y="28" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#8b8b97">nat@workstation :: agents · local llms · local-first tools</text>
+
+    <!-- Live indicator -->
+    <circle cx="1116" cy="23" r="4.5" fill="#34d399">
+      <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="1128" y="27" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#34d399">ONLINE</text>
+
+    <!-- Main Identity -->
+    <text x="44" y="96" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#f4f4f5" letter-spacing="-0.5">Nat Gurlain</text>
+    <text x="268" y="96" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" font-weight="700" fill="#a78bfa">@natgurlain</text>
+
+    <text x="44" y="130" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#8b8b97">AI Agents, Local LLM Serving, Local-First Tools &amp; Products</text>
+
+    <!-- Terminal prompt block -->
+    <rect x="44" y="154" width="690" height="132" rx="10" fill="#0d0d10" fill-opacity="0.95" stroke="#23232a" stroke-width="1.2"/>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">
+      <text x="64" y="182"><tspan fill="#a78bfa">$</tspan><tspan fill="#e4e4e7"> ./stack --status --local-first</tspan></text>
+      <text x="64" y="208"><tspan fill="#71717a">[ok]</tspan><tspan fill="#c4b5fd"> agents: </tspan><tspan fill="#f4f4f5" font-weight="700">Seraph · MAAS</tspan><tspan fill="#71717a"> · </tspan><tspan fill="#a78bfa">14 DeepSeek Harness plugins</tspan></text>
+      <text x="64" y="234"><tspan fill="#71717a">[ok]</tspan><tspan fill="#34d399"> serving:</tspan><tspan fill="#f4f4f5" font-weight="700"> hangar</tspan><tspan fill="#8b8b97"> (multi-GPU proxy)</tspan><tspan fill="#71717a"> · </tspan><tspan fill="#34d399">inkling-3090 (~190 tok/s)</tspan></text>
+      <text x="64" y="260"><tspan fill="#71717a">[ok]</tspan><tspan fill="#38bdf8"> tools:  </tspan><tspan fill="#f4f4f5" font-weight="700"> Utter</tspan><tspan fill="#8b8b97"> (macOS Swift)</tspan><tspan fill="#71717a"> · </tspan><tspan fill="#38bdf8">WorkWall · Hush · Repaint · Brace</tspan></text>
+    </g>
+    <rect x="676" y="247" width="9" height="16" fill="#a78bfa">
+      <animate attributeName="opacity" values="1;0;1" dur="1.05s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Right 2x2 focus cards -->
+    <g transform="translate(760, 154)">
+      <rect x="0" y="0" width="190" height="60" rx="10" fill="#141418" stroke="#23232a" stroke-width="1.2"/>
+      <text x="14" y="22" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#71717a">AI AGENTS</text>
+      <text x="176" y="22" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8b8b97">14 DSH plugins</text>
+      <text x="14" y="47" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#a78bfa">Seraph + MAAS</text>
+
+      <rect x="204" y="0" width="192" height="60" rx="10" fill="#141418" stroke="#23232a" stroke-width="1.2"/>
+      <text x="218" y="22" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#71717a">LOCAL LLMS</text>
+      <text x="382" y="22" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8b8b97">RTX 3090 tuned</text>
+      <text x="218" y="47" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#34d399">Hangar</text>
+
+      <rect x="0" y="72" width="190" height="60" rx="10" fill="#141418" stroke="#23232a" stroke-width="1.2"/>
+      <text x="14" y="94" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#71717a">LOCAL TOOLS</text>
+      <text x="176" y="94" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8b8b97">Swift · Ext</text>
+      <text x="14" y="119" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#38bdf8">5 Native &amp; Web</text>
+
+      <rect x="204" y="72" width="192" height="60" rx="10" fill="#141418" stroke="#23232a" stroke-width="1.2"/>
+      <text x="218" y="94" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#71717a">PRODUCTS</text>
+      <text x="382" y="94" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8b8b97">AI · Books · Web3</text>
+      <text x="218" y="119" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#c4b5fd">4 Live Apps</text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="318" rx="16" stroke="#23232a" stroke-width="1.5"/>
+</svg>

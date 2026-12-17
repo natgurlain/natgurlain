@@ -100,8 +100,8 @@ I focus on software that keeps you in control: agents with explicit approval car
     <img height="170" alt="GitHub streak" src="https://streak-stats.demolab.com?user=natgurlain&amp;hide_border=true">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=natgurlain&amp;theme=github_dark">
-    <img height="170" alt="GitHub stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=natgurlain">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/github-stats-dark.svg">
+    <img height="170" alt="GitHub activity and top languages" src="assets/github-stats-light.svg">
   </picture>
 </p>
 

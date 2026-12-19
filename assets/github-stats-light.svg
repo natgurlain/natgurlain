@@ -9,12 +9,12 @@
   <text x="438" y="28" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#52525b">@natgurlain</text>
 
   <!-- KPI Columns -->
-  <text x="90" y="72" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#18181b">38,971</text>
+  <text x="90" y="72" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#18181b">39,263</text>
   <text x="90" y="92" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#52525b">Contributions</text>
 
   <line x1="158" y1="48" x2="158" y2="96" stroke="#e4e4e7" stroke-width="1"/>
 
-  <text x="232" y="72" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#6d28d9">292</text>
+  <text x="232" y="72" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#6d28d9">293</text>
   <text x="232" y="92" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#52525b">Active Days</text>
 
   <line x1="306" y1="48" x2="306" y2="96" stroke="#e4e4e7" stroke-width="1"/>
@@ -27,23 +27,23 @@
   <!-- Top Languages -->
   <rect x="22" y="124" width="416" height="8" rx="4" fill="#f4f4f5"/>
   <g clip-path="url(#barClip-light)">
-    <rect x="22.00" y="124" width="287.91" height="8" fill="#3178c6"/>
-    <rect x="309.91" y="124" width="70.30" height="8" fill="#f1e05a"/>
-    <rect x="380.21" y="124" width="19.99" height="8" fill="#3572A5"/>
-    <rect x="400.20" y="124" width="8.66" height="8" fill="#663399"/>
-    <rect x="408.86" y="124" width="6.18" height="8" fill="#dea584"/>
-    <rect x="415.04" y="124" width="22.96" height="8" fill="#8b8b97"/>
+    <rect x="22.00" y="124" width="270.86" height="8" fill="#3178c6"/>
+    <rect x="292.86" y="124" width="72.43" height="8" fill="#f1e05a"/>
+    <rect x="365.30" y="124" width="20.60" height="8" fill="#3572A5"/>
+    <rect x="385.90" y="124" width="16.83" height="8" fill="#ff5a03"/>
+    <rect x="402.72" y="124" width="8.40" height="8" fill="#663399"/>
+    <rect x="411.13" y="124" width="26.87" height="8" fill="#8b8b97"/>
   </g>
   <circle cx="26" cy="148" r="4" fill="#3178c6"/>
-  <text x="35" y="152" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#18181b">TypeScript <tspan fill="#52525b">69.2%</tspan></text>
+  <text x="35" y="152" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#18181b">TypeScript <tspan fill="#52525b">65.1%</tspan></text>
   <circle cx="166" cy="148" r="4" fill="#f1e05a"/>
-  <text x="175" y="152" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#18181b">JavaScript <tspan fill="#52525b">16.9%</tspan></text>
+  <text x="175" y="152" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#18181b">JavaScript <tspan fill="#52525b">17.4%</tspan></text>
   <circle cx="306" cy="148" r="4" fill="#3572A5"/>
-  <text x="315" y="152" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#18181b">Python <tspan fill="#52525b">4.8%</tspan></text>
-  <circle cx="26" cy="170" r="4" fill="#663399"/>
-  <text x="35" y="174" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#18181b">CSS <tspan fill="#52525b">2.1%</tspan></text>
-  <circle cx="166" cy="170" r="4" fill="#dea584"/>
-  <text x="175" y="174" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#18181b">Rust <tspan fill="#52525b">1.5%</tspan></text>
+  <text x="315" y="152" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#18181b">Python <tspan fill="#52525b">5.0%</tspan></text>
+  <circle cx="26" cy="170" r="4" fill="#ff5a03"/>
+  <text x="35" y="174" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#18181b">Astro <tspan fill="#52525b">4.0%</tspan></text>
+  <circle cx="166" cy="170" r="4" fill="#663399"/>
+  <text x="175" y="174" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#18181b">CSS <tspan fill="#52525b">2.0%</tspan></text>
   <circle cx="306" cy="170" r="4" fill="#8b8b97"/>
-  <text x="315" y="174" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#18181b">Other <tspan fill="#52525b">5.5%</tspan></text>
+  <text x="315" y="174" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#18181b">Other <tspan fill="#52525b">6.5%</tspan></text>
 </svg>
